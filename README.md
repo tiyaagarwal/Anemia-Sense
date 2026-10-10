@@ -38,7 +38,7 @@ Full history, with the original reproducible diagnosis script and its captured o
 | Logistic Regression | 75.5% (±5.1%) | 87.3% |
 | SVM | 71.9% (±5.2%) | 84.4% |
 
-**Held-out test set** (240 rows, stratified, never touched during model selection or tuning): accuracy 99.6%, macro-F1 99.5%, weighted-F1 99.6%, ROC-AUC (OVR, macro) 0.9999. Full per-class precision/recall/F1 and the confusion matrix: [`reports/metrics/latest_metrics.json`](reports/metrics/latest_metrics.json) (or the app's Model Performance page).
+**Held-out test set** (240 rows, stratified, never touched during model selection or tuning): accuracy 99.6%, macro-F1 99.5%, weighted-F1 99.6%, ROC-AUC (OVR, macro) 1.0000. Full per-class precision/recall/F1 and the confusion matrix: [`reports/metrics/latest_metrics.json`](reports/metrics/latest_metrics.json) (or the app's Model Performance page).
 
 These numbers are genuinely computed, not targeted — Logistic Regression and SVM visibly struggle relative to the boosted-tree models, which is exactly the kind of real differentiation you'd expect from a non-trivial multiclass problem. Two classes (Macrocytic anemia: 16 rows, Leukemia with thrombocytopenia: 10 rows) have very few examples; their per-class metrics carry wide uncertainty — see Limitations.
 
